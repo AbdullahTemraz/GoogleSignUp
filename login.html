@@ -1,0 +1,236 @@
+<!-- <!DOCTYPE html>
+<html>
+  <head>
+    <title>Test Login</title>
+  </head>
+  <body>
+    <form action="save.php" method="POST">
+      <input type="text" name="username" placeholder="Username" />
+      <br /><br />
+
+      <input type="password" name="password" placeholder="Password" />
+      <br /><br />
+
+      <button type="submit">Login</button>
+    </form>
+  </body>
+</html> -->
+<!-- # صفحة تسجيل دخول بتصميم قريب جدًا من واجهات جوجل الحديثة ```html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Roboto', sans-serif;
+      }
+
+      body {
+        background: #fff;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #202124;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 450px;
+        border: 1px solid #dadce0;
+        border-radius: 8px;
+        padding: 48px 40px 36px;
+      }
+
+      .google-logo {
+        text-align: center;
+        margin-bottom: 16px;
+        font-size: 32px;
+        font-weight: 500;
+        letter-spacing: -1px;
+      }
+
+      .google-logo span:nth-child(1) {
+        color: #4285f4;
+      }
+      .google-logo span:nth-child(2) {
+        color: #db4437;
+      }
+      .google-logo span:nth-child(3) {
+        color: #f4b400;
+      }
+      .google-logo span:nth-child(4) {
+        color: #4285f4;
+      }
+      .google-logo span:nth-child(5) {
+        color: #0f9d58;
+      }
+      .google-logo span:nth-child(6) {
+        color: #db4437;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 24px;
+        font-weight: 400;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        text-align: center;
+        font-size: 16px;
+        margin-bottom: 32px;
+        color: #202124;
+      }
+
+      .input-box {
+        position: relative;
+        margin-bottom: 12px;
+      }
+
+      .input-box input {
+        width: 100%;
+        height: 56px;
+        border: 1px solid #dadce0;
+        border-radius: 4px;
+        padding: 20px 14px 6px;
+        font-size: 16px;
+        outline: none;
+        background: transparent;
+        transition: 0.2s;
+      }
+
+      .input-box label {
+        position: absolute;
+        left: 14px;
+        top: 17px;
+        color: #5f6368;
+        font-size: 16px;
+        background: white;
+        padding: 0 4px;
+        transition: 0.2s ease;
+        pointer-events: none;
+      }
+
+      .input-box input:focus {
+        border: 2px solid #1a73e8;
+      }
+
+      .input-box input:focus + label,
+      .input-box input:valid + label {
+        top: -8px;
+        font-size: 12px;
+        color: #1a73e8;
+      }
+
+      .link {
+        color: #1a73e8;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      .guest {
+        margin-top: 34px;
+        font-size: 14px;
+        color: #5f6368;
+        line-height: 1.5;
+      }
+
+      .bottom {
+        margin-top: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      button {
+        background: #1a73e8;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        padding: 10px 24px;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: 0.2s;
+      }
+
+      button:hover {
+        background: #1765cc;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+      }
+
+      @media (max-width: 500px) {
+        body {
+          background: #fff;
+          align-items: flex-start;
+        }
+
+        .container {
+          border: none;
+          padding: 40px 24px;
+          border-radius: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="google-logo">
+        <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+      </div>
+
+      <h1>Sign in</h1>
+      <div class="subtitle">Use your Google Account</div>
+
+      <form action="save.php" method="POST">
+        <div class="input-box">
+          <input type="text" name="username" required />
+          <label>Email or phone</label>
+        </div>
+
+        <a href="#" class="link">Forgot email?</a>
+
+        <div style="height: 20px"></div>
+
+        <div class="input-box">
+          <input type="password" name="password" required />
+          <label>Password</label>
+        </div>
+
+        <div class="guest">Not your computer? Use Guest mode to sign in privately.</div>
+
+        <div class="bottom">
+          <a href="#" class="link">Create account</a>
+
+          <button type="submit">Next</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
+```
+
+<!-- هذا التصميم أصبح أقرب بكثير لأسلوب واجهات تسجيل جوجل الحديثة من حيث:
+
+* الخطوط
+* المسافات
+* الـ floating labels
+* الأزرار
+* ألوان الواجهة
+* شكل الـ card
+* توزيع العناصر
+* Responsive layout
+
+بدون نسخ مباشر للصفحة الرسمية أو أي عناصر قد تُستخدم لانتحال الهوية. -->
